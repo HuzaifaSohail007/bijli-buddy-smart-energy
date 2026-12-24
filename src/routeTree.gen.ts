@@ -10,33 +10,193 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AppliancesRouteImport } from './routes/appliances'
+import { Route as AssistantRouteImport } from './routes/assistant'
+import { Route as BillReaderRouteImport } from './routes/bill-reader'
+import { Route as BusinessRouteImport } from './routes/business'
+import { Route as CalculatorRouteImport } from './routes/calculator'
+import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as LoadSheddingRouteImport } from './routes/load-shedding'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as NotificationsRouteImport } from './routes/notifications'
+import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as SignupRouteImport } from './routes/signup'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AppliancesRoute = AppliancesRouteImport.update({
+  id: '/appliances',
+  path: '/appliances',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AssistantRoute = AssistantRouteImport.update({
+  id: '/assistant',
+  path: '/assistant',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BillReaderRoute = BillReaderRouteImport.update({
+  id: '/bill-reader',
+  path: '/bill-reader',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BusinessRoute = BusinessRouteImport.update({
+  id: '/business',
+  path: '/business',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CalculatorRoute = CalculatorRouteImport.update({
+  id: '/calculator',
+  path: '/calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
+  id: '/forgot-password',
+  path: '/forgot-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoadSheddingRoute = LoadSheddingRouteImport.update({
+  id: '/load-shedding',
+  path: '/load-shedding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NotificationsRoute = NotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportsRoute = ReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignupRoute = SignupRouteImport.update({
+  id: '/signup',
+  path: '/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/appliances': typeof AppliancesRoute
+  '/assistant': typeof AssistantRoute
+  '/bill-reader': typeof BillReaderRoute
+  '/business': typeof BusinessRoute
+  '/calculator': typeof CalculatorRoute
+  '/forgot-password': typeof ForgotPasswordRoute
+  '/load-shedding': typeof LoadSheddingRoute
+  '/login': typeof LoginRoute
+  '/notifications': typeof NotificationsRoute
+  '/reports': typeof ReportsRoute
+  '/settings': typeof SettingsRoute
+  '/signup': typeof SignupRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/appliances': typeof AppliancesRoute
+  '/assistant': typeof AssistantRoute
+  '/bill-reader': typeof BillReaderRoute
+  '/business': typeof BusinessRoute
+  '/calculator': typeof CalculatorRoute
+  '/forgot-password': typeof ForgotPasswordRoute
+  '/load-shedding': typeof LoadSheddingRoute
+  '/login': typeof LoginRoute
+  '/notifications': typeof NotificationsRoute
+  '/reports': typeof ReportsRoute
+  '/settings': typeof SettingsRoute
+  '/signup': typeof SignupRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/appliances': typeof AppliancesRoute
+  '/assistant': typeof AssistantRoute
+  '/bill-reader': typeof BillReaderRoute
+  '/business': typeof BusinessRoute
+  '/calculator': typeof CalculatorRoute
+  '/forgot-password': typeof ForgotPasswordRoute
+  '/load-shedding': typeof LoadSheddingRoute
+  '/login': typeof LoginRoute
+  '/notifications': typeof NotificationsRoute
+  '/reports': typeof ReportsRoute
+  '/settings': typeof SettingsRoute
+  '/signup': typeof SignupRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/appliances'
+    | '/assistant'
+    | '/bill-reader'
+    | '/business'
+    | '/calculator'
+    | '/forgot-password'
+    | '/load-shedding'
+    | '/login'
+    | '/notifications'
+    | '/reports'
+    | '/settings'
+    | '/signup'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/appliances'
+    | '/assistant'
+    | '/bill-reader'
+    | '/business'
+    | '/calculator'
+    | '/forgot-password'
+    | '/load-shedding'
+    | '/login'
+    | '/notifications'
+    | '/reports'
+    | '/settings'
+    | '/signup'
+  id:
+    | '__root__'
+    | '/'
+    | '/appliances'
+    | '/assistant'
+    | '/bill-reader'
+    | '/business'
+    | '/calculator'
+    | '/forgot-password'
+    | '/load-shedding'
+    | '/login'
+    | '/notifications'
+    | '/reports'
+    | '/settings'
+    | '/signup'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AppliancesRoute: typeof AppliancesRoute
+  AssistantRoute: typeof AssistantRoute
+  BillReaderRoute: typeof BillReaderRoute
+  BusinessRoute: typeof BusinessRoute
+  CalculatorRoute: typeof CalculatorRoute
+  ForgotPasswordRoute: typeof ForgotPasswordRoute
+  LoadSheddingRoute: typeof LoadSheddingRoute
+  LoginRoute: typeof LoginRoute
+  NotificationsRoute: typeof NotificationsRoute
+  ReportsRoute: typeof ReportsRoute
+  SettingsRoute: typeof SettingsRoute
+  SignupRoute: typeof SignupRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +208,107 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/appliances': {
+      id: '/appliances'
+      path: '/appliances'
+      fullPath: '/appliances'
+      preLoaderRoute: typeof AppliancesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/assistant': {
+      id: '/assistant'
+      path: '/assistant'
+      fullPath: '/assistant'
+      preLoaderRoute: typeof AssistantRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bill-reader': {
+      id: '/bill-reader'
+      path: '/bill-reader'
+      fullPath: '/bill-reader'
+      preLoaderRoute: typeof BillReaderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/business': {
+      id: '/business'
+      path: '/business'
+      fullPath: '/business'
+      preLoaderRoute: typeof BusinessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/calculator': {
+      id: '/calculator'
+      path: '/calculator'
+      fullPath: '/calculator'
+      preLoaderRoute: typeof CalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/forgot-password': {
+      id: '/forgot-password'
+      path: '/forgot-password'
+      fullPath: '/forgot-password'
+      preLoaderRoute: typeof ForgotPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/load-shedding': {
+      id: '/load-shedding'
+      path: '/load-shedding'
+      fullPath: '/load-shedding'
+      preLoaderRoute: typeof LoadSheddingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/notifications': {
+      id: '/notifications'
+      path: '/notifications'
+      fullPath: '/notifications'
+      preLoaderRoute: typeof NotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reports': {
+      id: '/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof ReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/signup': {
+      id: '/signup'
+      path: '/signup'
+      fullPath: '/signup'
+      preLoaderRoute: typeof SignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AppliancesRoute: AppliancesRoute,
+  AssistantRoute: AssistantRoute,
+  BillReaderRoute: BillReaderRoute,
+  BusinessRoute: BusinessRoute,
+  CalculatorRoute: CalculatorRoute,
+  ForgotPasswordRoute: ForgotPasswordRoute,
+  LoadSheddingRoute: LoadSheddingRoute,
+  LoginRoute: LoginRoute,
+  NotificationsRoute: NotificationsRoute,
+  ReportsRoute: ReportsRoute,
+  SettingsRoute: SettingsRoute,
+  SignupRoute: SignupRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

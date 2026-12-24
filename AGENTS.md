@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Bijli Buddy architecture
+- Keep phase one on TanStack's file-based routes with shared localStorage demo state; this brief intentionally defers backend and service integrations.
