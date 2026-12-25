@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "bun run build"
+  # On Netlify, Nitro writes static assets to dist/ and the SSR function to
+  # .netlify/functions-internal/. It does not create dist/client.
+  publish = "dist"
